@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intan Saravina 23</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <header class="site-top">
+    <a class="brand" href="index.html" aria-label="Intan Saravina 23">
+      <span>IS</span>
+      <strong>23</strong>
+    </a>
+    <nav class="main-nav" aria-label="Halaman">
+      <a href="index.html">Home</a>
+      <a href="letter.html">Surat</a>
+      <a href="wishes.html">Galaxy</a>
+      <a href="music.html">Musik</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="home-hero page-shell" aria-labelledby="homeTitle">
+      <div class="hero-copy">
+        <p class="eyebrow">25 Mei 2026 / Ulang Tahun Ke-23</p>
+        <h1 id="homeTitle">Intan Saravina</h1>
+        <p class="lead">
+          Hari ini bukan cuma ucapan. Ini satu dunia kecil yang dibuat khusus untuk merayakan Intan: video, pesan, bintang, dan playlist spesial untuk menemani ulang tahun ke-23.
+        </p>
+        <div class="hero-actions" aria-label="Aksi utama">
+          <button class="primary-action" id="playButton" type="button">
+            <span class="play-mark" aria-hidden="true"></span>
+            <span class="button-text">Putar Video</span>
+          </button>
+          <a class="ghost-action" href="music.html">Dengar Musik</a>
+        </div>
+      </div>
+
+      <div class="video-stage" aria-label="Video ucapan ulang tahun">
+        <div class="video-orbit" aria-hidden="true"></div>
+        <video id="birthdayVideo" class="birthday-video" controls playsinline preload="metadata">
+          <source src="ultah_compressed.mp4" type="video/mp4">
+          Browser ini belum mendukung pemutar video.
+        </video>
+        <button class="video-cover" id="videoCover" type="button" aria-label="Putar video ucapan ulang tahun">
+          <span class="cover-play" aria-hidden="true"></span>
+          <span class="cover-copy">
+            <span>Ucapan Video</span>
+            <strong>Untuk Intan</strong>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <section class="page-shell section-block" aria-labelledby="portalTitle">
+      <div class="section-heading">
+        <p class="eyebrow">Pilih kejutan</p>
+        <h2 id="portalTitle">Tiga pintu kecil untuk hari besar</h2>
+      </div>
+      <div class="portal-grid">
+        <a class="portal-card" href="letter.html">
+          <span>01</span>
+          <h3>Surat 23 Alasan</h3>
+          <p>Buka kartu satu per satu sampai pesan terakhir muncul.</p>
+        </a>
+        <a class="portal-card" href="wishes.html">
+          <span>02</span>
+          <h3>Wish Galaxy</h3>
+          <p>Sentuh bintang dan lihat harapan baik untuk Intan.</p>
+        </a>
+        <a class="portal-card" href="music.html">
+          <span>03</span>
+          <h3>Playlist Untuk Intan</h3>
+          <p>Enam lagu spesial dengan logo berbeda untuk tiap track.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="birthday-band" aria-label="Ucapan khusus">
+      <div class="page-shell band-inner">
+        <span class="big-23">23</span>
+        <p>
+          Untuk Intan Saravina: semoga umur 23 jadi fase yang lebih berani, lebih lembut, dan penuh hal baik yang datang tepat waktu.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Special birthday site for Intan Saravina</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

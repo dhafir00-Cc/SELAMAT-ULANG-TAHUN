@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Playlist Untuk Intan Saravina</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="music-page">
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <header class="site-top">
+    <a class="brand" href="index.html" aria-label="Intan Saravina 23">
+      <span>IS</span>
+      <strong>23</strong>
+    </a>
+    <nav class="main-nav" aria-label="Halaman">
+      <a href="index.html">Home</a>
+      <a href="letter.html">Surat</a>
+      <a href="wishes.html">Galaxy</a>
+      <a href="music.html">Musik</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="page-shell page-hero compact-hero" aria-labelledby="musicTitle">
+      <p class="eyebrow">Birthday playlist</p>
+      <h1 id="musicTitle">6 lagu kecil untuk Intan Saravina</h1>
+      <p class="lead">
+        Masukkan file lagu ke folder ini dengan nama <strong>music1.mp3</strong> sampai <strong>music6.mp3</strong>. Setiap track sudah punya logo sendiri dan siap diputar di HP.
+      </p>
+    </section>
+
+    <section class="page-shell music-layout" aria-label="Pemutar musik">
+      <article class="now-playing">
+        <div class="vinyl-stage" aria-hidden="true">
+          <div class="vinyl-disc" id="vinylDisc">
+            <span id="vinylNumber">01</span>
+          </div>
+        </div>
+
+        <div class="player-copy">
+          <p class="eyebrow">Now playing</p>
+          <h2 id="currentTitle">Lagu Pertama</h2>
+          <p id="currentNote">Track pembuka untuk membuat suasana ulang tahun terasa hangat.</p>
+        </div>
+
+        <audio id="musicAudio" preload="metadata"></audio>
+
+        <div class="player-controls" aria-label="Kontrol musik">
+          <button class="icon-action" id="prevTrack" type="button" aria-label="Lagu sebelumnya">Prev</button>
+          <button class="primary-action" id="toggleMusic" type="button">Putar Musik</button>
+          <button class="icon-action" id="nextTrack" type="button" aria-label="Lagu berikutnya">Next</button>
+        </div>
+
+        <div class="music-progress">
+          <span id="currentTime">0:00</span>
+          <input id="musicSeek" type="range" min="0" max="100" value="0" aria-label="Progress musik">
+          <span id="durationTime">0:00</span>
+        </div>
+
+        <p class="music-status" id="musicStatus">Pilih lagu atau tekan putar.</p>
+      </article>
+
+      <div class="track-grid" id="trackGrid" aria-label="Daftar lagu"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Six songs, one special birthday mood</span>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="music.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wish Galaxy Intan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <header class="site-top">
+    <a class="brand" href="index.html" aria-label="Intan Saravina 23">
+      <span>IS</span>
+      <strong>23</strong>
+    </a>
+    <nav class="main-nav" aria-label="Halaman">
+      <a href="index.html">Home</a>
+      <a href="letter.html">Surat</a>
+      <a href="wishes.html">Galaxy</a>
+      <a href="music.html">Musik</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="page-shell page-hero compact-hero" aria-labelledby="galaxyTitle">
+      <p class="eyebrow">Wish galaxy</p>
+      <h1 id="galaxyTitle">Langit kecil berisi harapan untuk Intan</h1>
+      <p class="lead">
+        Sentuh bintang yang menyala. Setiap bintang membawa satu harapan baik untuk umur 23.
+      </p>
+    </section>
+
+    <section class="page-shell galaxy-layout" aria-label="Peta bintang">
+      <div class="galaxy-panel">
+        <canvas id="wishGalaxy" class="galaxy-canvas" width="920" height="620"></canvas>
+      </div>
+      <aside class="wish-reader">
+        <p class="eyebrow">Bintang aktif</p>
+        <h2 id="wishTitle">Pilih satu bintang</h2>
+        <p id="wishText">
+          Harapan terbaik sedang menunggu disentuh.
+        </p>
+        <button class="ghost-action" id="shuffleWish" type="button">Acak Bintang</button>
+        <a class="primary-link" href="music.html">Buka Playlist</a>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Tap a star, keep a wish</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
